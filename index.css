@@ -1,0 +1,12 @@
+*{
+    padding: o;
+    margin: 0;
+    box-sizing: border-box;
+}
+div{
+    height: fit-content;
+    background-color: salmon;
+    padding: 20px 80px;
+    font-size: 2rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
